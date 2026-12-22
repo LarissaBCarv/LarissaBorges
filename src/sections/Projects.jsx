@@ -41,6 +41,30 @@ export default function Projects() {
 
       tags: ["React", "Responsive", "UI Design"],
     },
+    {
+      title: "NOCTURNA",
+
+      deploy: "https://nocturna-beta.vercel.app/",
+
+      description:
+        "Landing page para um estúdio de tatuagem fictício, com identidade visual dark luxury, estética editorial e layout responsivo.",
+
+      video: "/nocturna.mp4",
+
+      tags: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    },
+    {
+      title: "FIKA.",
+
+      deploy: "https://fika-liart.vercel.app/",
+
+      description:
+        "Landing page para uma cafeteria fictícia, com identidade visual jovem e descontraída, cores vibrantes, apresentação de cardápio e eventos, além de layout responsivo.",
+
+      video: "/fika.mp4",
+
+      tags: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    },
   ];
 
   useEffect(() => {
